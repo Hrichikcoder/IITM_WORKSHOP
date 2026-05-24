@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mood Quote Generator</title>
+</head>
+
+<body>
+
+    <h1>Mood Quote Generator</h1>
+
+    <form method="POST">
+
+        <select name="mood">
+
+            <option value="happy">Happy</option>
+            <option value="sad">Sad</option>
+            <option value="motivated">Motivated</option>
+            <option value="tired">Tired</option>
+
+        </select>
+
+        <button type="submit">
+            Get Quote
+        </button>
+
+    </form>
+
+    <h2>{{ quote }}</h2>
+
+</body>
+
+</html>
