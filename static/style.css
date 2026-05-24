@@ -1,30 +1,50 @@
 body {
+
     font-family: Arial;
     background: #0f172a;
     color: white;
 }
 
 .container {
+
     width: 400px;
     margin: auto;
     margin-top: 100px;
     text-align: center;
 }
 
+.subtitle {
+
+    color: #cbd5e1;
+}
+
 select,
 button {
+
     width: 100%;
     padding: 10px;
     margin-top: 10px;
+    border-radius: 8px;
 }
 
 button {
+
     background: #38bdf8;
     border: none;
     color: white;
     cursor: pointer;
 }
 
-h2 {
+.quote-box {
+
+    background: #1e293b;
     margin-top: 30px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.error {
+
+    color: #f87171;
+    margin-top: 15px;
 }
